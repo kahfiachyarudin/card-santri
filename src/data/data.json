@@ -1,0 +1,38 @@
+[
+  {
+    "nama": "Ahmad",
+    "kelas": "XI",
+    "hobi": "Coding",
+    "aktif": true
+  },
+  {
+    "nama": "Ali",
+    "kelas": "XII",
+    "hobi": "Membaca",
+    "aktif": false
+  },
+  {
+    "nama": "Umar",
+    "kelas": "X",
+    "hobi": "Futsal",
+    "aktif": true
+  },
+    {
+        "nama": "Aisyah",
+        "kelas": "XI",
+        "hobi": "Menyanyi",
+        "aktif": true
+    },
+    {
+        "nama": "Fatimah",
+        "kelas": "XII",
+        "hobi": "Menari",
+        "aktif": false
+    },
+    {
+        "nama": "Hassan",
+        "kelas": "X",
+        "hobi": "Bermain Game",
+        "aktif": true
+    }
+]
